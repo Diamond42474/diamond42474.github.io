@@ -24,3 +24,13 @@ html[saved-theme="light"] body .page > div#quartz-body div.sidebar {
 blockquote.transclude > h1:first-child {
   display: none;
 }
+
+// Make transcluded embeds blend in with the page (no border, no tint background)
+html[saved-theme="dark"] body .transclude,
+html[saved-theme="light"] body .transclude {
+  background-color: transparent;
+  border: none;
+  border-radius: 0;
+  margin: 0;
+  padding: 0;
+}
