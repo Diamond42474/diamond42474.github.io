@@ -26,8 +26,8 @@ blockquote.transclude > h1:first-child {
 }
 
 // Make transcluded embeds blend in with the page (no border, no tint background)
-html[saved-theme="dark"] body .transclude,
-html[saved-theme="light"] body .transclude {
+html[saved-theme="dark"] body blockquote.transclude,
+html[saved-theme="light"] body blockquote.transclude {
   background-color: transparent;
   border: none;
   border-radius: 0;
