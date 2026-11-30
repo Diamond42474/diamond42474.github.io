@@ -30,5 +30,5 @@ Flux.ai was used to generate the PCB (Printed Circuit Board) design as it allowe
 [[C2 Server]]
 ## System Architecture Overview
 This shows how the low-level flight system is connected to the web application that can be used to control the aircraft.
-![[Software Architecture.canvas]]
+![[projects/Project Peregrine/Software Architecture.canvas]]
 
