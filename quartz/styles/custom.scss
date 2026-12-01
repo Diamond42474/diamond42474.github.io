@@ -34,3 +34,13 @@ html[saved-theme="light"] body blockquote.transclude {
   margin: 0;
   padding: 0;
 }
+
+// Site header profile icon (profile image next to the site title)
+html body .page-header header .profile-icon {
+  width: 2.25rem;
+  height: 2.25rem;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid var(--border);
+  margin-right: 0.75rem;
+}
