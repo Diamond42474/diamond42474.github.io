@@ -42,4 +42,4 @@ TLDR; you do whatever works for you, but here's why I've been building this:
 ![[Pasted image 20261205222029.png|Raw recording waterfall image]]
 > Waterfall of a ~5s recording using the [recorder tool](https://github.com/Diamond42474/pico-constellation/tree/master/tools/recorder) taken on 12-5-2026
 
-As you can see from the above image, there is some major work that needs to be done on the analog front-end to make sure we get a clean signal in. We're getting some major signal reflections which from my current understanding is caused by an impedance mismatch in the circuit. We're also getting a bit of aliasing (ironically from the reflections) which would be caused by the lack of low-pass filter sitting on the circuit. 
+As you can see from the above image, there is some work that needs to be done on the analog front-end to make sure we get a clean signal in. We're getting a bit of aliasing at the edges which is to be expected since I for some reason made the decision to not put a IIR low-pass filter before the ADC, so that's something we'll update in the future. 
