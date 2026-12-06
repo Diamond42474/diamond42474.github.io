@@ -37,3 +37,9 @@ TLDR; you do whatever works for you, but here's why I've been building this:
 3. *It's cheap*. APRS-capable radios are like $60 on the low end, and if you're looking at APRS radios, you probably already have a normal one. This circuit is like $10 of components (at prototype quantities) and boom you have something you can send texts with.
 4. *Hardware agnostic*. I'm just starting to try out Meshtastic, but I'm not totally onboard with the idea that EVERY node is running the same radio chip from a SINGLE manufacturer. 
 5. *Open-Source*. APRS is neat and all over, but it's basically stale as far as development goes. I wanted something with the ability to adapt and meet user's needs like Meshtastic's eco system, but fully open-source (Meshtastic users have no control over the PHY layer). 
+
+# GNU Radio
+![[Pasted image 20261205222029.png|Raw recording waterfall image]]
+> Waterfall of a ~5s recording using the [recorder tool](https://github.com/Diamond42474/pico-constellation/tree/master/tools/recorder) taken on 12-5-2026
+
+As you can see from the above image, there is some major work that needs to be done on the analog front-end to make sure we get a clean signal in. We're getting some major signal reflections which from my current understanding is caused by an impedance mismatch in the circuit. We're also getting a bit of aliasing (ironically from the reflections) which would be caused by the lack of low-pass filter sitting on the circuit. 
