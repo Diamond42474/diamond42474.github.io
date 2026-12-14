@@ -10,6 +10,7 @@ NTLDR; Peregrine Constellation is a custom [MANET](https://en.wikipedia.org/wiki
 Instead of needing a special radio (typically expensive), you just plug this thing into your 20-year-old hand-held and you're up and running. Plug another unit into your mobile station and now you have a functioning network. 
 
 # Blog
+- [[2026-12-13]] **Stretched Bit Banged Bits**
 - [[2026-11-16]] **Finally Another Step**
 - [[2026-08-23]] **Sync or Sink**
 - [[2026-08-16]] **Ground Work**
@@ -40,6 +41,7 @@ TLDR; you do whatever works for you, but here's why I've been building this:
 
 # GNU Radio
 ![[Pasted image 20261205222029.png|Raw recording waterfall image]]
+> [!note] Recorder tool test
 > Waterfall of a ~5s recording using the [recorder tool](https://github.com/Diamond42474/pico-constellation/tree/master/tools/recorder) taken on 12-5-2026
 
 As you can see from the above image, there is some work that needs to be done on the analog front-end to make sure we get a clean signal in. We're getting a bit of aliasing at the edges which is to be expected since I for some reason made the decision to not put a IIR low-pass filter before the ADC, so that's something we'll update in the future. 
