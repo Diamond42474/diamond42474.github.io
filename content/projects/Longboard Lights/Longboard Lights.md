@@ -119,3 +119,13 @@ Block-level view; the image below shows the physical wiring.
 
 ![[Circuit Diagram.png]]
 
+Picture of the actual circuit:
+![[IMG_3304.jpeg]]
+> [!note] No ATtiny85s
+> The only thing that's not in this picture is the pair of ATtiny85s. The ATtiny85s go in those 8-pin holders so that I could take them out to flash firmware
+# Gallery 
+![[66019664077__DB918C95-B21D-4663-9371-ED90BB20969C.jpeg]]
+
+![[IMG_3316.jpeg]]
+
+![[IMG_3287.jpeg]]
