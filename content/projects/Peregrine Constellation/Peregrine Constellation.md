@@ -10,6 +10,7 @@ NTLDR; Peregrine Constellation is a custom [MANET](https://en.wikipedia.org/wiki
 Instead of needing a special radio (typically expensive), you just plug this thing into your 20-year-old hand-held and you're up and running. Plug another unit into your mobile station and now you have a functioning network. 
 
 # Blog
+- [[2027-01-01]] **Claude and One Thousand Two Hundred Baud**
 - [[2026-12-26]] **Christmas Cheer & 500 Baud Is Here**
 - [[2026-12-13]] **Stretched Bit Banged Bits**
 - [[2026-11-16]] **Finally Another Step**
